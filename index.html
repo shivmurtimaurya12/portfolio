@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shiv maurya| Portfolio</title>
+  <link href="Style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <span class="logo">Shiv Portfolio</span>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Hi, I'm Shiv maurya</h1>
+    <p>Web Developer | React Enthusiast | Problem Solver</p>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate web developer with experience in building responsive and interactive websites using React, JavaScript, and modern web technologies.
+    </p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <span class="skill-item">React</span>
+      <span class="skill-item">JavaScript</span>
+      <span class="skill-item">HTML</span>
+      <span class="skill-item">CSS</span>
+      <span class="skill-item">Node.js</span>
+      <span class="skill-item">Git</span>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3 class="project-title">Portfolio Website</h3>
+      <p>Personal portfolio built with HTML, CSS, and JavaScript showcasing my skills and projects.</p>
+    </div>
+    <div class="project-card">
+      <h3 class="project-title">Todo App</h3>
+      <p>A simple and effective todo application using JavaScript and local storage.</p>
+    </div>
+    <div class="project-card">
+      <h3 class="project-title">Weather App</h3>
+      <p>Weather forecast app using public APIs and responsive design.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact</h2>
+    <form class="contact-form" id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <div id="formStatus" style="margin-top:1rem;color:#00aaff;"></div>
+  </section>
+
+  <footer class="footer">
+    &copy; <span id="year"></span> Shiv maurya. All rights reserved.
+  </footer>
+
+  <script src="index.js"> </script>
+</body>
+</html>
